@@ -1,9 +1,26 @@
 sources:
+- http://www.canusa.de/baerenbeobachtung/baerenbeobachtung-katmai-national-park.html#tab-2 (04/22/2016, 14:58)
+- http://www.visit-usa.at/alaska_katmai_national_park.html (04/22/2016, 15:20)
+- http://www.geo.de/reisen/community/reisebericht/660059/1/Alaska-Kuestenbraunbaeren-im-Katmai-National-Park (04/22/2016, 15:24)
+- http://www.alaskausa.de/Destinations/Parks%20and%20Public%20Lands/Katmai%20National%20Park%20and%20Preserve.aspx (04/22/2016, 16:02)
+- https://www.outdoorseiten.net/forum/showthread.php/81930-Alaska-Im-Valley-Of-Ten-Thousand-Smokes (04/24/2016, 17:15)
 
 pictures:
-- http://people.wku.edu/charles.smith/chronob/GRIGGS.jpg
-- https://www.posterlounge.de/images/middle/poster-katmai-nationalpark-205657.jpg
-- https://upload.wikimedia.org/wikipedia/commons/7/7c/Brown_Bear,_Hallo_Bay,_Katmai_National_Park_3.jpg
-- https://upload.wikimedia.org/wikipedia/commons/1/1e/Katmai_Crater_1980.jpg
-- http://travelchannel.sndimg.com/content/dam/images/travel/fullset/2011/11/10/7c/Katmai-National-Park.rend.tccom.966.544.jpeg
-- http://www.artflakes.com/artwork/products/273010/poster/1c2df45c3218e011baff83e4a3275d77.jpg
+- http://people.wku.edu/charles.smith/chronob/GRIGGS.jpg (04/24/2016, 18:09)
+- https://www.posterlounge.de/images/middle/poster-katmai-nationalpark-205657.jpg (04/24/2016, 18:00)
+- https://upload.wikimedia.org/wikipedia/commons/7/7c/Brown_Bear,_Hallo_Bay,_Katmai_National_Park_3.jpg (04/24/2016, 18:17)
+- https://upload.wikimedia.org/wikipedia/commons/1/1e/Katmai_Crater_1980.jpg (04/24/2016, 18:56)
+- http://travelchannel.sndimg.com/content/dam/images/travel/fullset/2011/11/10/7c/Katmai-National-Park.rend.tccom.966.544.jpeg (04/24/2016, 18:57)
+- http://www.artflakes.com/artwork/products/273010/poster/1c2df45c3218e011baff83e4a3275d77.jpg (04/24/2016, 18:59)
+- https://upload.wikimedia.org/wikipedia/commons/7/7c/Brown_Bear,_Hallo_Bay,_Katmai_National_Park_3.jpg (04/22/2016, 15:59)
+- http://www.reisereiz.de/wp-content/uploads/2011/04/alaska-brooks-falls-camp-1000-16.jpg (04/22/2016, 16:00)
+- http://www.alaska-in-pictures.com/data/media/6/mt-griggs-volcano-aerial_6316.jpg (04/24/2016, 14:29)
+- https://farm2.staticflickr.com/1070/538020722_3db0189ef8_z.jpg (04/24/2016, 14:30)
+- https://www.nps.gov/katm/planyourvisit/images/Lava_plug_of_Novarupta_taken_from_the_crater_rim_above_it-688-px.jpg (04/24/2016, 17:17)
+- https://media-cdn.tripadvisor.com/media/photo-s/03/2c/ed/83/brooks-camp.jpg (04/24/2016, 17:39)
+- http://s1.thingpic.com/images/TF/F6Z7y1kajZQvLVu1ixfByewx.jpeg (04/24/2016, 18:03)
+- https://www.nps.gov/katm/planyourvisit/images/Bear-Viewing-Calendar-688-px.jpg (04/24/2016, 18:08)
+- http://images.nationalgeographic.com/wpf/media-live/photos/000/021/cache/katmai-brown-bears_2124_600x450.jpg (04/24/2016, 18:09)
+- https://portsinthestorm.files.wordpress.com/2015/07/screen-shot-2015-07-07-at-12-52-12-pm.png (04/24/2016, 18:12)
+- http://www.expeditionsalaska.com/ramblings/wp-content/uploads/2011/11/11_aug8118.jpg (04/24/2016, 18:17)
+- http://travelchannel.sndimg.com/content/dam/images/travel/fullset/2011/11/10/7c/Katmai-National-Park.rend.tccom.966.544.jpeg (04/24/2016, 18:17)
